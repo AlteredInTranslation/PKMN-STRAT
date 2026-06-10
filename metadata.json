@@ -1,0 +1,6 @@
+{
+  "name": "Pokemon Type Matcher",
+  "description": "Helps you analyze your Pokémon team types, recommends synergy-increasing type combos, and lists notable viable Pokémon.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
